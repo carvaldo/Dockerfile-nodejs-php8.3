@@ -1,10 +1,12 @@
-# Dockerfile Node.js + PHP 8.3
+# Dockerfile Node.js + PHP 8.4
 
-Imagem Docker baseada em `php:8.3-cli` para desenvolvimento web, com Node.js LTS, Composer e extensões PHP comuns para projetos modernos.
+Imagem Docker baseada em `php:8.4-cli` para desenvolvimento web, com Node.js LTS, Composer e extensões PHP comuns para projetos modernos.
+
+O repositório/imagem no Docker Hub permanece `carvaldo/node-php8.3` por compatibilidade com stacks existentes (ex.: Lxtec-Stack).
 
 ## O que esta imagem inclui
 
-- PHP 8.3 (CLI)
+- PHP 8.4 (CLI)
 - Node.js LTS (via NodeSource)
 - Composer
 - Locale `pt_BR.UTF-8`
@@ -32,7 +34,7 @@ docker build -t carvaldo/node-php8.3 .
 Padrão sugerido de versão para publicação:
 
 - `carvaldo/node-php8.3:latest`
-- `carvaldo/node-php8.3:1.0.x`
+- `carvaldo/node-php8.3:1.5.x`
 
 ## Executar o container
 

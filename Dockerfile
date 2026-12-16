@@ -1,4 +1,4 @@
-FROM php:8.3-cli
+FROM php:8.4-cli
 
 # UID/GID do host para o usuário www-data (evita problemas de permissão)
 ARG UID=1000
