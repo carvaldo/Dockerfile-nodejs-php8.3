@@ -10,7 +10,7 @@ O repositório/imagem no Docker Hub permanece `carvaldo/node-php8.3` por compati
 - Node.js LTS (via NodeSource)
 - Composer
 - Locale `pt_BR.UTF-8`
-- Utilitários de sistema (`curl`, `wget`, `zip`, `unzip`, `nano`, `ping`, `poppler-utils`)
+- Utilitários de sistema (`curl`, `wget`, `zip`, `unzip`, `nano`, `ping`, `poppler-utils`, `libtiff-tools` — inclui `tiffinfo`)
 - Python 3 com `numpy`, `PIL` e `scipy` (`python3`, `python3-numpy`, `python3-pil`, `python3-scipy`)
 - Tesseract OCR com idioma português (`tesseract-ocr`, `tesseract-ocr-por`)
 - Chrome for Testing e ChromeDriver no mesmo milestone (`156.0.8078.80`). Binários em `/opt/chrome/chrome` e `/usr/bin/chromedriver`, com symlinks `chromium` / `google-chrome`. Não use o `chromedriver` empacotado pelo Laravel Dusk em `vendor/`: a versão diverge e a sessão do browser não abre.
@@ -34,7 +34,7 @@ docker build -t carvaldo/node-php8.3 .
 Padrão sugerido de versão para publicação:
 
 - `carvaldo/node-php8.3:latest`
-- `carvaldo/node-php8.3:1.5.x`
+- `carvaldo/node-php8.3:1.6.x`
 
 ## Executar o container
 
@@ -64,6 +64,7 @@ verapdf --version
 python3 --version
 tesseract --version
 pdftoppm -v
+tiffinfo
 ```
 
 ## Observações

@@ -46,6 +46,7 @@ RUN apt-get update && apt-get install -y \
     xdg-utils \
     git \
     poppler-utils \
+    libtiff-tools \
     python3 \
     python3-numpy \
     python3-pil \
